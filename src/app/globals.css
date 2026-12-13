@@ -1,0 +1,130 @@
+@import "../components/sites/positionxero/fonts.css";
+@import "../components/sites/positionxero/shell.css";
+@import "../components/sites/positionxero/scenes.css";
+@import "../components/sites/positionxero/revenue.css";
+@import "../components/sites/positionxero/agency.css";
+
+:root {
+  --night: #05070a;
+  --white: #f2f5f7;
+  --soft: #d6dde3;
+  --grey: #a3aeb8;
+  --dim: #74818c;
+  --hairline: #f2f5f71f;
+  --orange: #ff6a1f;
+  --blue: #2ee6ff;
+  --type: "IBM Plex Mono", monospace;
+  --headline: Archivo, Arial, sans-serif;
+  --margin: 5vw;
+  --caption: 12px;
+  color: var(--white);
+  background: var(--night);
+  font:
+    16px Inter,
+    Arial,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+h3,
+p,
+figure,
+ul,
+ol,
+dl,
+dd,
+fieldset,
+input,
+button {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+h1,
+h2,
+h3 {
+  font: 700 1em/1 var(--headline);
+  letter-spacing: -0.02em;
+}
+ul,
+ol {
+  list-style: none;
+}
+img,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+a,
+button {
+  transition:
+    color 0.2s,
+    background-color 0.25s,
+    border-color 0.25s;
+}
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+main:focus {
+  outline: none;
+}
+.pill,
+.actions a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: 3em;
+  padding: 13px 25px;
+  background: var(--orange);
+  color: var(--night);
+  font: 400 var(--caption) var(--type);
+  letter-spacing: 0.16em;
+}
+@media (hover: hover) {
+  a:hover {
+    color: var(--blue);
+  }
+  .pill:hover,
+  .actions a:hover {
+    background: var(--white);
+    color: var(--night);
+  }
+}
+@media (max-width: 768px) {
+  :root {
+    --margin: 6vw;
+    --caption: 13px;
+  }
+  .pill {
+    font-size: 14px;
+    letter-spacing: 0.06em;
+    min-height: 44px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

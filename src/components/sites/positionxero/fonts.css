@@ -1,0 +1,71 @@
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/sites/positionxero/fonts/archivo-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/sites/positionxero/fonts/archivo-latin-600-normal-3bby0zsw.woff2")
+    format("woff2");
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/sites/positionxero/fonts/archivo-latin-700-normal-d9chmwgj.woff2")
+    format("woff2");
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("/sites/positionxero/fonts/ibm-plex-mono-latin-300-normal-brs-c4ka.woff2")
+    format("woff2");
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/sites/positionxero/fonts/ibm-plex-mono-latin-400-normal-dmj8vg8y.woff2")
+    format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url("/sites/positionxero/fonts/inter-latin-200-normal-cgiq4gbf.woff2")
+    format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("/sites/positionxero/fonts/inter-latin-300-normal-bvlfkggi.woff2")
+    format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/sites/positionxero/fonts/inter-latin-500-normal-cerq10x2.woff2")
+    format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/sites/positionxero/fonts/inter-latin-600-normal-lgql8muc.woff2")
+    format("woff2");
+}

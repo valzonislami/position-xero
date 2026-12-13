@@ -1,0 +1,298 @@
+.bypass {
+  position: fixed;
+  left: 16px;
+  top: 12px;
+  background: white;
+  color: black;
+  padding: 10px;
+  z-index: 100;
+  transform: translateY(-180%);
+  font: 12px var(--type);
+}
+.bypass:focus {
+  transform: none;
+}
+#loading {
+  display: none;
+}
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  #loading {
+    display: grid;
+    place-items: center;
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    background: var(--night);
+    pointer-events: none;
+    transition: opacity 0.32s;
+  }
+  #loading canvas {
+    width: 80vw;
+    height: 100svh;
+  }
+  #loading span {
+    position: absolute;
+    top: calc(50% + 12vw);
+    font: 300 11px/1.4 var(--type);
+  }
+  #loading[data-done="true"] {
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      opacity 0.32s,
+      visibility 0s 0.32s;
+  }
+}
+.binary-trail {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 55;
+}
+#masthead {
+  position: fixed;
+  inset: 0 0 auto;
+  height: 120px;
+  padding-inline: 50px;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+  transition:
+    transform 0.4s,
+    color 0.25s;
+}
+#masthead > * {
+  pointer-events: auto;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  letter-spacing: 0.06em;
+  font: 700 17px var(--headline);
+}
+.brand::before {
+  content: "";
+  width: 22px;
+  height: 19px;
+  background: currentColor;
+  mask: url("/sites/positionxero/svg/inline/position-xero-home-3aff4ff1.svg")
+    center / contain no-repeat;
+}
+#masthead nav {
+  display: flex;
+  gap: 28px;
+  font: 11px var(--type);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--grey);
+}
+#masthead .pill {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  padding: 12px 20px;
+}
+#masthead button,
+#directory {
+  display: none;
+}
+body[data-header-hidden="true"]:not([data-menu-open="true"])
+  #masthead:not(:focus-within) {
+  transform: translateY(-110%);
+}
+body[data-light="true"] #masthead {
+  color: var(--night);
+}
+body[data-light="true"] #masthead nav {
+  color: #3a454f;
+}
+body[data-light="true"] #masthead a:hover {
+  color: #005e6b;
+}
+#chapters {
+  position: fixed;
+  left: 4vw;
+  bottom: 32px;
+  display: flex;
+  gap: 28px;
+  z-index: 15;
+  transition: opacity 0.25s;
+  align-items: start;
+}
+#chapters button {
+  font: 9px var(--type);
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  padding: 8px 0 0;
+  border-top: 1px solid currentColor;
+  text-align: left;
+  min-width: 56px;
+  color: var(--dim);
+}
+#chapters span {
+  display: flex;
+  gap: 2px;
+  margin-top: 8px;
+}
+#chapters i {
+  height: 1px;
+  width: 28%;
+  background: currentColor;
+}
+#chapters button[data-active="true"],
+#chapters button:hover {
+  color: var(--white);
+  border-color: var(--blue);
+}
+#chapters button[data-active="true"] i[data-active="true"] {
+  background: var(--blue);
+}
+[data-light="true"] #chapters button {
+  color: #3a454f;
+}
+[data-light="true"] #chapters button[data-active="true"] {
+  border-color: var(--orange);
+}
+#chapters[data-hidden="true"],
+#bulletin[data-hidden="true"],
+#cue[data-hidden="true"] {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+@media (max-width: 949px) {
+  #masthead {
+    padding-inline: 24px;
+  }
+  #masthead nav {
+    gap: 14px;
+  }
+}
+@media (max-width: 768px) {
+  #chapters,
+  #masthead nav,
+  #masthead .pill {
+    display: none;
+  }
+  #masthead {
+    height: 90px;
+    padding-inline: 16px 9px;
+  }
+  .brand {
+    min-height: 45px;
+  }
+  #masthead button {
+    display: grid;
+    align-content: center;
+    justify-items: end;
+    gap: 5px;
+    padding: 7px;
+    width: 44px;
+    height: 44px;
+  }
+  #masthead button::before,
+  #masthead button::after {
+    content: "";
+    width: 26px;
+    height: 1px;
+    background: currentColor;
+    transition: transform 0.25s;
+  }
+  #masthead button::after {
+    width: 16px;
+  }
+  #masthead button[aria-expanded="true"]::before {
+    transform: translateY(3px) rotate(45deg);
+  }
+  #masthead button[aria-expanded="true"]::after {
+    width: 26px;
+    transform: translateY(-3px) rotate(-45deg);
+  }
+  #directory {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: end;
+    background: #05070a80;
+    z-index: 49;
+    visibility: hidden;
+    opacity: 0;
+    transition:
+      visibility 0.3s,
+      opacity 0.3s;
+  }
+  #directory > div {
+    background: var(--night);
+    width: min(86vw, 419px);
+    padding: 110px clamp(24px, 10vw, 48px) 48px;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: space-between;
+    transform: translateX(100%);
+    transition: transform 0.38s;
+    overscroll-behavior: contain;
+  }
+  #directory nav:first-child a {
+    display: flex;
+    align-items: center;
+    min-height: 42px;
+    font: 600 20px var(--headline);
+    letter-spacing: -0.01em;
+  }
+  #directory nav + nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font: 14px var(--type);
+    color: var(--grey);
+  }
+  body[data-menu-open="true"] {
+    overflow: hidden;
+  }
+  body[data-menu-open="true"] #masthead {
+    color: white;
+  }
+  body[data-menu-open="true"] #directory {
+    visibility: visible;
+    opacity: 1;
+  }
+  body[data-menu-open="true"] #directory > div {
+    transform: none;
+  }
+}
+
+/* Keep the same navigation destinations when the drawer can't run. */
+@media (scripting: none) and (max-width: 768px) {
+  #masthead {
+    position: static;
+    height: auto;
+    padding: 16px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  #masthead button {
+    display: none;
+  }
+  #masthead nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 20px;
+  }
+  #masthead nav a {
+    display: grid;
+    align-items: center;
+    min-height: 44px;
+  }
+  body:not(.js-enabled) #main #stage {
+    padding-top: 0;
+  }
+}
+body.no-3d #main :focus-visible {
+  scroll-margin-top: 128px;
+}

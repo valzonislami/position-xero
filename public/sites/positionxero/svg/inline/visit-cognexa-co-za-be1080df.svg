@@ -1,0 +1,5 @@
+<svg class="cognexa__arrow" viewBox="0 0 80 60" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 4 Q4 4 4 30 Q4 56 14 56" fill="none" stroke="currentColor" stroke-width="3"></path>
+            <path d="M66 4 Q76 4 76 30 Q76 56 66 56" fill="none" stroke="currentColor" stroke-width="3"></path>
+            <path d="M30 42 50 22M34 22h16v16" fill="none" stroke="currentColor" stroke-width="3"></path>
+          </svg>
